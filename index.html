@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreshBox Mini – Fresh Meals Anytime</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      line-height: 1.6;
+      background: linear-gradient(180deg, #f4f7f9 0%, #e9f1ee 40%, #0b0f14 100%);
+      color: #1b1f23;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1f7a5f, #2fd4a4);
+      color: #ffffff;
+      padding: 6rem 1.5rem 7rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255,255,255,0.15) 1px, transparent 1px);
+      background-size: 24px 24px;
+      opacity: 0.35;
+    }
+
+    header h1 { font-size: 3.2rem; margin-bottom: 0.5rem; }
+    header p { font-size: 1.3rem; opacity: 0.95; }
+
+    header svg { position: absolute; bottom: -1px; left: 0; width: 100%; }
+
+    section {
+      padding: 5rem 1.5rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #1f7a5f;
+      margin-bottom: 1.5rem;
+      font-size: 2.4rem;
+      letter-spacing: 0.4px;
+    }
+
+    p {
+      color: #2b2f33;
+      font-size: 1.08rem;
+    }
+
+    .dark p { color: #cfd6dd; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2.5rem;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 2.2rem;
+      border-radius: 22px;
+      box-shadow: 0 20px 45px rgba(0,0,0,0.12);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      position: relative;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      border: 1px solid rgba(47,212,164,0.25);
+      pointer-events: none;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 30px 70px rgba(0,0,0,0.18);
+    }
+
+    .icon { font-size: 2.8rem; margin-bottom: 1rem; }
+
+    .features {
+      background: linear-gradient(180deg, #f1f7f4, #e7f0ec);
+    }
+
+    .dark {
+      background: linear-gradient(180deg, #10151b, #0b0f14);
+      color: #e6edf3;
+    }
+
+    .image-row {
+      display: flex;
+      gap: 3rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .image-row img {
+      max-width: 560px;
+      width: 100%;
+      border-radius: 28px;
+      box-shadow: 0 30px 70px rgba(0,0,0,0.3);
+    }
+
+    .architecture svg {
+      filter: drop-shadow(0 20px 40px rgba(47,212,164,0.25));
+    }
+
+    .cta {
+      background: linear-gradient(135deg, #1f7a5f, #2fd4a4);
+      color: #ffffff;
+      text-align: center;
+      padding: 6rem 1.5rem;
+      border-radius: 60px 60px 0 0;
+    }
+
+    .cta a {
+      display: inline-block;
+      margin-top: 2rem;
+      background: #ffffff;
+      color: #1f7a5f;
+      padding: 1.2rem 2.8rem;
+      border-radius: 60px;
+      text-decoration: none;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      transition: all 0.3s ease;
+    }
+
+    .cta a:hover { transform: scale(1.08); box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+
+    footer {
+      background: #0b0f14;
+      color: #9aa4ad;
+      text-align: center;
+      padding: 2.5rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>FreshBox Mini+</h1>
+  <p>Fresh, healthy meals – anytime, anywhere</p>
+  <svg viewBox="0 0 1440 90" xmlns="http://www.w3.org/2000/svg"><path fill="#f4f7f9" d="M0,64L1440,0L1440,320L0,320Z"></path></svg>
+</header>
+
+<section>
+  <h2>The Problem</h2>
+  <div class="image-row" style="justify-content: center; text-align: center;">
+    <p style="max-width: 620px; font-size: 1.15rem;">
+      Modern students and professionals operate under intense time pressure. Healthy food options are limited,
+      queues are long, and fast food dominates everyday choices.
+    </p>
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="Fast food lifestyle" />
+  </div>
+</section>
+
+<section>
+  <h2>The Solution</h2>
+  <div class="grid">
+    <div class="card"><div class="icon">🧊</div><h3>Smart Fridge</h3><p>Fresh meals securely stored and available 24/7.</p></div>
+    <div class="card"><div class="icon">📱</div><h3>QR Access</h3><p>Scan, unlock, pick your meal in seconds.</p></div>
+    <div class="card"><div class="icon">💳</div><h3>Automated Payments</h3><p>Seamless, cashless, fully digital checkout.</p></div>
+  </div>
+</section>
+
+<section class="features">
+  <h2>Smart Features</h2>
+  <div class="grid">
+    <div class="card"><div class="icon">🤖</div><strong>AI Nutrition</strong><br>Personalized meal recommendations</div>
+    <div class="card"><div class="icon">♻️</div><strong>Reusable Packaging</strong><br>Sustainable return system</div>
+    <div class="card"><div class="icon">🔥</div><strong>Smart Heating</strong><br>Optimal temperature on demand</div>
+    <div class="card"><div class="icon">📊</div><strong>Mobile App</strong><br>History, alerts & insights</div>
+  </div>
+</section>
+
+<section>
+  <h2>Who Is It For?</h2>
+  <div class="grid">
+    <div class="card">🎓 Universities & Students</div>
+    <div class="card">🏢 Corporate Offices</div>
+    <div class="card">🏋️ Gyms & Sport Centers</div>
+    <div class="card">💚 Wellness-focused Organizations</div>
+  </div>
+</section>
+
+<section class="dark">
+  <h2>Smart Fridge Architecture</h2>
+  <div class="image-row architecture" style="justify-content: center; text-align: center;">
+    <svg width="460" height="560" viewBox="0 0 420 520" xmlns="http://www.w3.org/2000/svg">
+      <rect x="80" y="20" width="260" height="480" rx="26" fill="#0d131a" stroke="#2fd4a4" stroke-width="2" />
+      <rect x="110" y="70" width="200" height="90" rx="14" fill="#111820" />
+      <text x="210" y="125" fill="#2fd4a4" text-anchor="middle" font-size="14">Meal Compartments</text>
+      <rect x="110" y="180" width="200" height="70" rx="14" fill="#111820" />
+      <text x="210" y="222" fill="#2fd4a4" text-anchor="middle" font-size="14">Cooling System</text>
+      <rect x="110" y="270" width="200" height="70" rx="14" fill="#111820" />
+      <text x="210" y="312" fill="#2fd4a4" text-anchor="middle" font-size="14">IoT Sensors</text>
+      <rect x="110" y="360" width="200" height="70" rx="14" fill="#111820" />
+      <text x="210" y="402" fill="#2fd4a4" text-anchor="middle" font-size="14">QR Lock & Payments</text>
+    </svg>
+    <p>
+      FreshBox Mini integrates <strong>hardware</strong>, <strong>software</strong>, and <strong>AI intelligence</strong>.
+      Sensors continuously monitor freshness and stock, while the cloud backend enables predictive restocking
+      and real-time analytics.
+    </p>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Ready to Transform Everyday Dining?</h2>
+  <p>Bring intelligent, healthy food access to your organization.</p>
+  <a href="#">Become a Partner</a>
+</section>
+
+<footer>
+  <p>FreshBox Mini © 2025 | Eat intelligently.</p>
+</footer>
+
+</body>
+</html>
